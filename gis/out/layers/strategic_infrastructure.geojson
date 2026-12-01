@@ -1,0 +1,24 @@
+{
+"type": "FeatureCollection",
+"name": "strategic_infrastructure",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Chattogram Port", "type": "seaport", "status": "operating", "lat": 22.31, "lon": 91.8, "district": "Chittagong", "points": 3.0, "source": "Chittagong Port Authority" }, "geometry": { "type": "Point", "coordinates": [ 91.8, 22.31 ] } },
+{ "type": "Feature", "properties": { "name": "Mongla Port", "type": "seaport", "status": "operating", "lat": 22.48, "lon": 89.6, "district": "Bagerhat", "points": 3.0, "source": "Mongla Port Authority" }, "geometry": { "type": "Point", "coordinates": [ 89.6, 22.48 ] } },
+{ "type": "Feature", "properties": { "name": "Payra Port", "type": "seaport", "status": "operating", "lat": 21.985, "lon": 90.27, "district": "Patuakhali", "points": 3.0, "source": "Payra Port Authority" }, "geometry": { "type": "Point", "coordinates": [ 90.27, 21.985 ] } },
+{ "type": "Feature", "properties": { "name": "Matarbari Deep Sea Port", "type": "seaport", "status": "under construction", "lat": 21.73, "lon": 91.88, "district": "Cox's Bazar", "points": 1.5, "source": "Chittagong Port Authority / JICA" }, "geometry": { "type": "Point", "coordinates": [ 91.88, 21.73 ] } },
+{ "type": "Feature", "properties": { "name": "Hazrat Shahjalal International Airport", "type": "international airport", "status": "operating", "lat": 23.843, "lon": 90.398, "district": "Dhaka", "points": 2.0, "source": "CAAB" }, "geometry": { "type": "Point", "coordinates": [ 90.398, 23.843 ] } },
+{ "type": "Feature", "properties": { "name": "Shah Amanat International Airport", "type": "international airport", "status": "operating", "lat": 22.249, "lon": 91.813, "district": "Chittagong", "points": 2.0, "source": "CAAB" }, "geometry": { "type": "Point", "coordinates": [ 91.813, 22.249 ] } },
+{ "type": "Feature", "properties": { "name": "Osmani International Airport", "type": "international airport", "status": "operating", "lat": 24.963, "lon": 91.867, "district": "Sylhet", "points": 2.0, "source": "CAAB" }, "geometry": { "type": "Point", "coordinates": [ 91.867, 24.963 ] } },
+{ "type": "Feature", "properties": { "name": "Chattogram EPZ", "type": "EPZ", "status": "operating", "lat": 22.295, "lon": 91.79, "district": "Chittagong", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 91.79, 22.295 ] } },
+{ "type": "Feature", "properties": { "name": "Karnaphuli EPZ", "type": "EPZ", "status": "operating", "lat": 22.27, "lon": 91.795, "district": "Chittagong", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 91.795, 22.27 ] } },
+{ "type": "Feature", "properties": { "name": "Dhaka EPZ", "type": "EPZ", "status": "operating", "lat": 23.95, "lon": 90.275, "district": "Dhaka", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 90.275, 23.95 ] } },
+{ "type": "Feature", "properties": { "name": "Adamjee EPZ", "type": "EPZ", "status": "operating", "lat": 23.705, "lon": 90.51, "district": "Narayanganj", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 90.51, 23.705 ] } },
+{ "type": "Feature", "properties": { "name": "Cumilla EPZ", "type": "EPZ", "status": "operating", "lat": 23.45, "lon": 91.18, "district": "Comilla", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 91.18, 23.45 ] } },
+{ "type": "Feature", "properties": { "name": "Mongla EPZ", "type": "EPZ", "status": "operating", "lat": 22.47, "lon": 89.6, "district": "Bagerhat", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 89.6, 22.47 ] } },
+{ "type": "Feature", "properties": { "name": "Ishwardi EPZ", "type": "EPZ", "status": "operating", "lat": 24.13, "lon": 89.07, "district": "Pabna", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 89.07, 24.13 ] } },
+{ "type": "Feature", "properties": { "name": "Uttara EPZ", "type": "EPZ", "status": "operating", "lat": 25.89, "lon": 88.95, "district": "Nilphamari", "points": 1.0, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 88.95, 25.89 ] } },
+{ "type": "Feature", "properties": { "name": "BEPZA Economic Zone Mirsarai", "type": "economic zone", "status": "under development", "lat": 22.72, "lon": 91.56, "district": "Chittagong", "points": 0.5, "source": "BEPZA" }, "geometry": { "type": "Point", "coordinates": [ 91.56, 22.72 ] } },
+{ "type": "Feature", "properties": { "name": "National Special Economic Zone Mirsarai", "type": "economic zone", "status": "under development", "lat": 22.745, "lon": 91.52, "district": "Chittagong", "points": 0.5, "source": "BEZA" }, "geometry": { "type": "Point", "coordinates": [ 91.52, 22.745 ] } }
+]
+}

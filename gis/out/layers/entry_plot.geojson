@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "entry_plot",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Astha plot (representative, 140 x 140 m)" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 91.783084975998392, 22.31057284787024 ], [ 91.783074016474856, 22.311837352452635 ], [ 91.781715017885787, 22.311827148914205 ], [ 91.781725989640961, 22.310562644970837 ], [ 91.783084975998392, 22.31057284787024 ] ] ] } }
+]
+}

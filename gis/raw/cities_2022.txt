@@ -1,0 +1,47 @@
+# BBS Population and Housing Census 2022 (via Wikipedia 'List of cities of Bangladesh by population'), city|pop|district(geoBoundaries name)
+Dhaka|10295786|Dhaka
+Chittagong|3230507|Chittagong
+Gazipur|2677715|Gazipur
+Narayanganj|967951|Narayanganj
+Khulna|719557|Khulna
+Rangpur|708570|Rangpur
+Mymensingh|577000|Mymensingh
+Rajshahi|553288|Rajshahi
+Sylhet|532839|Sylhet
+Bogura|486016|Bogra
+Cumilla|440233|Comilla
+Barishal|419484|Barisal
+Savar|384105|Dhaka
+Brahmanbaria|264341|Brahamanbaria
+Sreepur|258973|Gazipur
+Kaliakair|249111|Gazipur
+Faridpur|237266|Faridpur
+Feni|234356|Feni
+Kushtia|221806|Kushtia
+Tangail|212887|Tangail
+Dinajpur|212288|Dinajpur
+Jessore|209352|Jessore
+Chandpur|203451|Chandpur
+Chapainawabganj|201005|Nawabganj
+Tarabo|197672|Narayanganj
+Cox's Bazar|196385|Cox's Bazar
+Sirajganj|188549|Sirajganj
+Narsingdi|180711|Narsingdi
+Naogaon|178649|Naogaon
+Pabna|176005|Pabna
+Jamalpur|158889|Jamalpur
+Bhairab|156297|Kishoreganj
+Saidpur|143538|Nilphamari
+Jhenaidah|140271|Jhenaidah
+Satkhira|138411|Satkhira
+Kishoreganj|138063|Kishoreganj
+Lakshmipur|132230|Lakshmipur
+Maijdee Court|132198|Noakhali
+Sherpur|123516|Sherpur
+Netrokona|122299|Netrakona
+Magura|114249|Magura
+Gopalganj|108523|Gopalganj
+Rangamati|106069|Rangamati
+Ghorashal|101690|Narsingdi
+Thakurgaon|100462|Thakurgaon
+Chowmuhani|100065|Noakhali

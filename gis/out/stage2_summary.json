@@ -1,0 +1,215 @@
+{
+ "weights": {
+  "n_exposed": 0.25,
+  "n_coast": 0.1,
+  "n_cyclone": 0.05,
+  "c_market": 0.1,
+  "c_cbd": 0.1,
+  "c_jobs": 0.1,
+  "c_airport": 0.05,
+  "b_seismic": 0.1,
+  "b_ground": 0.1,
+  "b_land": 0.05
+ },
+ "groups": {
+  "need": [
+   "n_exposed",
+   "n_coast",
+   "n_cyclone"
+  ],
+  "commerce": [
+   "c_market",
+   "c_cbd",
+   "c_jobs",
+   "c_airport"
+  ],
+  "build": [
+   "b_seismic",
+   "b_ground",
+   "b_land"
+  ]
+ },
+ "ranking": [
+  {
+   "id": "S1",
+   "name": "South Halishahar (Astha)",
+   "score": 75.2,
+   "grp_need": 95.1,
+   "grp_commerce": 82.0,
+   "grp_build": 33.7
+  },
+  {
+   "id": "S4",
+   "name": "North Kattali",
+   "score": 72.8,
+   "grp_need": 92.6,
+   "grp_commerce": 63.0,
+   "grp_build": 54.8
+  },
+  {
+   "id": "S3",
+   "name": "Patenga",
+   "score": 67.3,
+   "grp_need": 91.4,
+   "grp_commerce": 58.5,
+   "grp_build": 41.3
+  },
+  {
+   "id": "S2",
+   "name": "Agrabad",
+   "score": 63.6,
+   "grp_need": 48.3,
+   "grp_commerce": 94.1,
+   "grp_build": 45.5
+  },
+  {
+   "id": "S8",
+   "name": "Cox's Bazar town",
+   "score": 62.8,
+   "grp_need": 90.5,
+   "grp_commerce": 30.4,
+   "grp_build": 63.9
+  },
+  {
+   "id": "S6",
+   "name": "Anwara",
+   "score": 60.6,
+   "grp_need": 83.8,
+   "grp_commerce": 33.5,
+   "grp_build": 61.4
+  },
+  {
+   "id": "S5",
+   "name": "Kumira (Sitakunda)",
+   "score": 51.6,
+   "grp_need": 85.3,
+   "grp_commerce": 6.7,
+   "grp_build": 60.3
+  },
+  {
+   "id": "S7",
+   "name": "Banshkhali",
+   "score": 43.3,
+   "grp_need": 72.4,
+   "grp_commerce": 9.9,
+   "grp_build": 43.3
+  },
+  {
+   "id": "S9",
+   "name": "Barishal city",
+   "score": 36.5,
+   "grp_need": 0.0,
+   "grp_commerce": 47.0,
+   "grp_build": 80.0
+  }
+ ],
+ "alternative_weights": {
+  "base 40/35/25": {
+   "order": [
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga",
+    "Agrabad"
+   ],
+   "S1_rank": 1
+  },
+  "equal thirds": {
+   "order": [
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga",
+    "Agrabad"
+   ],
+   "S1_rank": 1
+  },
+  "need-led 60/25/15": {
+   "order": [
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga",
+    "Cox's Bazar town"
+   ],
+   "S1_rank": 1
+  },
+  "commerce-led 25/55/20": {
+   "order": [
+    "South Halishahar (Astha)",
+    "Agrabad",
+    "North Kattali",
+    "Patenga"
+   ],
+   "S1_rank": 1
+  },
+  "build-led 25/30/45": {
+   "order": [
+    "North Kattali",
+    "South Halishahar (Astha)",
+    "Agrabad",
+    "Cox's Bazar town"
+   ],
+   "S1_rank": 2
+  },
+  "equal sub-criteria": {
+   "order": [
+    "South Halishahar (Astha)",
+    "Agrabad",
+    "North Kattali",
+    "Patenga"
+   ],
+   "S1_rank": 1
+  }
+ },
+ "coastal_strip_width": {
+  "2 km coastal strip": {
+   "order": [
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga",
+    "Cox's Bazar town"
+   ],
+   "S1_score": 74.7
+  },
+  "3 km coastal strip": {
+   "order": [
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga",
+    "Agrabad"
+   ],
+   "S1_score": 75.2
+  },
+  "5 km coastal strip": {
+   "order": [
+    "Agrabad",
+    "South Halishahar (Astha)",
+    "North Kattali",
+    "Patenga"
+   ],
+   "S1_score": 75.2
+  }
+ },
+ "monte_carlo": {
+  "perturbed (alpha = 20 x base)": {
+   "first_place_share": {
+    "South Halishahar (Astha)": 0.658,
+    "North Kattali": 0.243,
+    "Agrabad": 0.042,
+    "Cox's Bazar town": 0.028,
+    "Anwara": 0.022
+   },
+   "S1_median_rank": 1.0,
+   "S1_top2_share": 0.897
+  },
+  "random (flat Dirichlet)": {
+   "first_place_share": {
+    "Agrabad": 0.358,
+    "South Halishahar (Astha)": 0.243,
+    "Anwara": 0.227,
+    "North Kattali": 0.08,
+    "Cox's Bazar town": 0.052
+   },
+   "S1_median_rank": 2.0,
+   "S1_top2_share": 0.566
+  }
+ }
+}

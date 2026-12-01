@@ -1,0 +1,260 @@
+{
+ "weights": {
+  "h_cyclone": 0.15,
+  "h_surge": 0.1,
+  "h_rain": 0.05,
+  "h_wind": 0.05,
+  "h_proj": 0.05,
+  "p_pop": 0.15,
+  "p_density": 0.1,
+  "c_urban": 0.1,
+  "c_infra": 0.1,
+  "b_seismic": 0.1,
+  "b_ground": 0.05
+ },
+ "groups": {
+  "need": [
+   "h_cyclone",
+   "h_surge",
+   "h_rain",
+   "h_wind",
+   "h_proj"
+  ],
+  "people": [
+   "p_pop",
+   "p_density"
+  ],
+  "commerce": [
+   "c_urban",
+   "c_infra"
+  ],
+  "build": [
+   "b_seismic",
+   "b_ground"
+  ]
+ },
+ "top10": [
+  {
+   "district": "Chittagong",
+   "score": 70.4,
+   "grp_need": 70.6,
+   "grp_people": 76.2,
+   "grp_commerce": 91.4,
+   "grp_build": 32.2
+  },
+  {
+   "district": "Dhaka",
+   "score": 66.7,
+   "grp_need": 40.7,
+   "grp_people": 100.0,
+   "grp_commerce": 68.8,
+   "grp_build": 77.8
+  },
+  {
+   "district": "Cox's Bazar",
+   "score": 58.4,
+   "grp_need": 86.0,
+   "grp_people": 51.8,
+   "grp_commerce": 31.1,
+   "grp_build": 32.2
+  },
+  {
+   "district": "Barisal",
+   "score": 55.4,
+   "grp_need": 66.7,
+   "grp_people": 48.4,
+   "grp_commerce": 27.0,
+   "grp_build": 75.0
+  },
+  {
+   "district": "Noakhali",
+   "score": 54.4,
+   "grp_need": 70.3,
+   "grp_people": 55.0,
+   "grp_commerce": 22.9,
+   "grp_build": 52.8
+  },
+  {
+   "district": "Bhola",
+   "score": 53.9,
+   "grp_need": 82.2,
+   "grp_people": 39.1,
+   "grp_commerce": 0.0,
+   "grp_build": 75.0
+  },
+  {
+   "district": "Patuakhali",
+   "score": 53.3,
+   "grp_need": 72.9,
+   "grp_people": 36.7,
+   "grp_commerce": 18.8,
+   "grp_build": 75.0
+  },
+  {
+   "district": "Khulna",
+   "score": 52.6,
+   "grp_need": 59.9,
+   "grp_people": 44.8,
+   "grp_commerce": 30.8,
+   "grp_build": 75.0
+  },
+  {
+   "district": "Bagerhat",
+   "score": 52.4,
+   "grp_need": 69.7,
+   "grp_people": 33.0,
+   "grp_commerce": 25.0,
+   "grp_build": 75.0
+  },
+  {
+   "district": "Narayanganj",
+   "score": 52.3,
+   "grp_need": 44.0,
+   "grp_people": 71.8,
+   "grp_commerce": 40.4,
+   "grp_build": 57.8
+  }
+ ],
+ "alternative_weights": {
+  "base 40/25/20/15": {
+   "top5": [
+    "Chittagong",
+    "Dhaka",
+    "Cox's Bazar",
+    "Barisal",
+    "Noakhali"
+   ],
+   "chittagong_rank": 1
+  },
+  "equal 25/25/25/25": {
+   "top5": [
+    "Dhaka",
+    "Chittagong",
+    "Gazipur",
+    "Barisal",
+    "Narayanganj"
+   ],
+   "chittagong_rank": 2
+  },
+  "need-led 55/20/15/10": {
+   "top5": [
+    "Chittagong",
+    "Cox's Bazar",
+    "Bhola",
+    "Dhaka",
+    "Noakhali"
+   ],
+   "chittagong_rank": 1
+  },
+  "people-led 25/40/20/15": {
+   "top5": [
+    "Dhaka",
+    "Chittagong",
+    "Narayanganj",
+    "Gazipur",
+    "Comilla"
+   ],
+   "chittagong_rank": 2
+  },
+  "commerce-led 25/25/35/15": {
+   "top5": [
+    "Chittagong",
+    "Dhaka",
+    "Gazipur",
+    "Narayanganj",
+    "Cox's Bazar"
+   ],
+   "chittagong_rank": 1
+  },
+  "safety-led 30/20/15/35": {
+   "top5": [
+    "Dhaka",
+    "Chittagong",
+    "Barisal",
+    "Bhola",
+    "Patuakhali"
+   ],
+   "chittagong_rank": 2
+  },
+  "equal sub-criteria": {
+   "top5": [
+    "Dhaka",
+    "Chittagong",
+    "Cox's Bazar",
+    "Barisal",
+    "Patuakhali"
+   ],
+   "chittagong_rank": 2
+  },
+  "hazard ignored 0/40/35/25": {
+   "top5": [
+    "Dhaka",
+    "Chittagong",
+    "Gazipur",
+    "Narayanganj",
+    "Rajshahi"
+   ],
+   "chittagong_rank": 2
+  }
+ },
+ "monte_carlo": {
+  "perturbed (Dirichlet, alpha = 20 x base weight)": {
+   "runs": 10000,
+   "first_place_share": {
+    "Chittagong": 0.61,
+    "Dhaka": 0.311,
+    "Bhola": 0.025,
+    "Cox's Bazar": 0.023,
+    "Khulna": 0.01,
+    "Bagerhat": 0.008
+   },
+   "chittagong_median_rank": 1.0,
+   "chittagong_top3_share": 0.936
+  },
+  "random (flat Dirichlet)": {
+   "runs": 10000,
+   "first_place_share": {
+    "Dhaka": 0.406,
+    "Chittagong": 0.316,
+    "Cox's Bazar": 0.133,
+    "Khulna": 0.041,
+    "Bagerhat": 0.038,
+    "Barguna": 0.024
+   },
+   "chittagong_median_rank": 2.0,
+   "chittagong_top3_share": 0.723
+  },
+  "within coastal zone (19 districts)": {
+   "districts": 19,
+   "top5": [
+    "Chittagong",
+    "Cox's Bazar",
+    "Barisal",
+    "Noakhali",
+    "Bhola"
+   ],
+   "perturbed": {
+    "first_place_share": {
+     "Chittagong": 0.891,
+     "Bhola": 0.029,
+     "Cox's Bazar": 0.025,
+     "Khulna": 0.022,
+     "Barisal": 0.012
+    },
+    "chittagong_median_rank": 1.0,
+    "chittagong_top3_share": 0.945
+   },
+   "random": {
+    "first_place_share": {
+     "Chittagong": 0.597,
+     "Cox's Bazar": 0.166,
+     "Khulna": 0.088,
+     "Bagerhat": 0.05,
+     "Bhola": 0.028
+    },
+    "chittagong_median_rank": 1.0,
+    "chittagong_top3_share": 0.79
+   }
+  }
+ }
+}

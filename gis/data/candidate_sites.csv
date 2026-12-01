@@ -1,0 +1,10 @@
+id,name,district,lat,lon,cbd_lat,cbd_lon,note
+S1,South Halishahar (Astha),Chittagong,22.3112,91.7824,22.3260,91.8090,open parcel seen in 2024-25 satellite imagery; chosen as the representative plot
+S2,Agrabad,Chittagong,22.3260,91.8090,22.3260,91.8090,commercial centre of Chattogram
+S3,Patenga,Chittagong,22.2450,91.7950,22.3260,91.8090,beside the airport and the river mouth
+S4,North Kattali,Chittagong,22.3700,91.7700,22.3260,91.8090,coast north of Halishahar
+S5,Kumira (Sitakunda),Chittagong,22.5180,91.7050,22.3260,91.8090,industrial coast on the Dhaka highway
+S6,Anwara,Chittagong,22.2050,91.8350,22.3260,91.8090,south bank of the Karnaphuli
+S7,Banshkhali,Chittagong,22.0200,91.9050,22.3260,91.8090,rural coast hit hardest in 1991
+S8,Cox's Bazar town,Cox's Bazar,21.4300,91.9800,21.4450,91.9750,best site of the second district
+S9,Barishal city,Barisal,22.7010,90.3530,22.7010,90.3600,best site of the third district

@@ -1,0 +1,18 @@
+name,type,status,lat,lon,district,points,source
+Chattogram Port,seaport,operating,22.310,91.800,Chittagong,3,Chittagong Port Authority
+Mongla Port,seaport,operating,22.480,89.600,Bagerhat,3,Mongla Port Authority
+Payra Port,seaport,operating,21.985,90.270,Patuakhali,3,Payra Port Authority
+Matarbari Deep Sea Port,seaport,under construction,21.730,91.880,Cox's Bazar,1.5,Chittagong Port Authority / JICA
+Hazrat Shahjalal International Airport,international airport,operating,23.843,90.398,Dhaka,2,CAAB
+Shah Amanat International Airport,international airport,operating,22.249,91.813,Chittagong,2,CAAB
+Osmani International Airport,international airport,operating,24.963,91.867,Sylhet,2,CAAB
+Chattogram EPZ,EPZ,operating,22.295,91.790,Chittagong,1,BEPZA
+Karnaphuli EPZ,EPZ,operating,22.270,91.795,Chittagong,1,BEPZA
+Dhaka EPZ,EPZ,operating,23.950,90.275,Dhaka,1,BEPZA
+Adamjee EPZ,EPZ,operating,23.705,90.510,Narayanganj,1,BEPZA
+Cumilla EPZ,EPZ,operating,23.450,91.180,Comilla,1,BEPZA
+Mongla EPZ,EPZ,operating,22.470,89.600,Bagerhat,1,BEPZA
+Ishwardi EPZ,EPZ,operating,24.130,89.070,Pabna,1,BEPZA
+Uttara EPZ,EPZ,operating,25.890,88.950,Nilphamari,1,BEPZA
+BEPZA Economic Zone Mirsarai,economic zone,under development,22.720,91.560,Chittagong,0.5,BEPZA
+National Special Economic Zone Mirsarai,economic zone,under development,22.745,91.520,Chittagong,0.5,BEZA
