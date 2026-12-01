@@ -2,7 +2,8 @@
 
 A two-stage GIS study of where Astha should stand. Stage 1 scores all 64 districts of Bangladesh. Stage 2 compares nine candidate sites inside the leading districts. Weights, criteria and candidate sites were fixed before any score was computed, and the weights were then varied 10,000 times.
 
-**Interactive map:** `docs/index.html` (open it in a browser, or switch on GitHub Pages and go to `/gis/docs/`).
+**StoryMap:** https://arcg.is/1KPrey2
+**Interactive map:** https://sajid-300.github.io/astha-hsea26/gis/docs/ (also `docs/index.html`).
 **Report:** `report/HSEA26-3N2AH3_Site_Selection_GIS.pdf`.
 **ArcGIS Pro:** `arcgis/build_astha_site_map.py` builds the map and writes `HSEA26-3N2AH3_Site_Selection.mpkx`.
 **StoryMap script:** `storymap/STORYMAP.md`.
