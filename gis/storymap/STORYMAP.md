@@ -32,6 +32,14 @@ Since 1970, 17 cyclones of 64 knots or more have tracked through the sea and lan
 
 ---
 
+## 2b. How things have changed, and where they are heading
+
+Fifty-five years of cyclones, forty years of weather, the people of every district from 2015 to 2030, and one high-resolution climate model to 2050. The cyclones keep coming to the same coast, the north-west gets hotter first, and Chattogram keeps growing.
+
+**Place:** the video `18_GIS_Site_Story.mp4` (StoryMaps: + > Video > upload, or link the copy in the GitHub `gis/out/video` folder).
+
+---
+
 ## 3. Stage 1: all 64 districts
 
 Eleven criteria in four groups scored every district from 0 to 100: cyclone history, surge exposure, present rain and wind (2005-2024), projected change to 2050, population, density, city population, ports, airports and EPZs, the BNBC 2020 seismic coefficient and the ground.

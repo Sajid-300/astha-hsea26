@@ -38,6 +38,7 @@ Each video replays a calculation that is already in the submitted documents, so 
 | 15 Solar | Annual sun on every facade sector, ray-traced against the other towers; panels only where they earn their place: 1,430 MWh from 1,701 kWp against 1,424 MWh from 4,077 kWp in the first scheme | ray-traced facade model; Sustainability Metrics sections 3 and 8 |
 | 16 Wind turbines | Power curve of the Bergey Excel 15, the mean hub wind the 246 MWh design yield implies (about 4.4 m/s), and the four cyclones during which the heads are lowered and output is zero | NREL turbine-models data; ERA5 gusts |
 | 17 Safety sensors | One safety network: a cyclone replay (signal timing illustrative), a fire drill and an earthquake drill, with the sensors and automatic actions of the documents | Sustainability Metrics section 15 |
+| 18 GIS site story | How the hazards, the weather and the people have changed and where they are heading: every cyclone since 1970, ERA5 weather 1981-2024 at four cities, district population 2015-2030 (projected after the census), CMIP6 projection to 2050, and the resulting district and site scores (in `gis/out/video/`) | IBTrACS, ERA5, WorldPop, CMIP6 MRI-AGCM3-2-S; `gis/video/18_gis_site_story.py` |
 
 Inputs marked ASSUMED in the documents (soil column, some cost rates, mix proportions) are design assumptions to be replaced by site investigation, trial mixes and quotations.
 

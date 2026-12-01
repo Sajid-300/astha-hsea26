@@ -4,8 +4,8 @@
 How to run (ArcGIS Pro 3.x):
   1. Copy the whole gis/ folder of the repository to your computer (for example D:\\Astha\\gis).
   2. Open ArcGIS Pro with any project (a blank Map project is fine).
-  3. Open the Python window (Analysis > Python > Python Window) and run:
-         exec(open(r"D:\\Astha\\gis\\arcgis\\build_astha_site_map.py", encoding="utf-8").read())
+  3. Open the Python window (Analysis > Python > Python Window) and run (one line):
+         p = r"D:\\Astha\\gis\\arcgis\\build_astha_site_map.py"; exec(open(p, encoding="utf-8").read(), {"__file__": p, "__name__": "__main__"})
      or run it from the ArcGIS Pro Python Command Prompt:  propy D:\\Astha\\gis\\arcgis\\build_astha_site_map.py
   4. The script writes arcgis\\Astha_Site_Study.gdb, adds a map called "Astha Site Study" to the project,
      and saves arcgis\\HSEA26-3N2AH3_Site_Selection.mpkx.
@@ -14,7 +14,14 @@ Inputs: the GeoJSON layers in out/layers/ (made by make_layers.py; all WGS 84).
 import os, sys
 import arcpy
 
-HERE = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd()
+def _find_here():
+    if '__file__' in globals():
+        return os.path.dirname(os.path.abspath(__file__))
+    for c in [os.getcwd(), os.path.join(os.getcwd(), 'arcgis'), os.path.join(os.getcwd(), 'gis', 'arcgis')]:
+        if os.path.exists(os.path.join(c, '..', 'out', 'layers', 'districts_scored.geojson')):
+            return os.path.abspath(c)
+    sys.exit('Run with: p = r"<path>\\gis\\arcgis\\build_astha_site_map.py"; exec(open(p, encoding="utf-8").read(), {"__file__": p, "__name__": "__main__"})')
+HERE = _find_here()
 ROOT = os.path.dirname(HERE)
 LAYERS = os.path.join(ROOT, 'out', 'layers')
 GDB = os.path.join(HERE, 'Astha_Site_Study.gdb')

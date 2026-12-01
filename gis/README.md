@@ -27,6 +27,8 @@ python make_webmap.py         # docs/index.html
 python make_figures.py        # out/figures/*.png
 ```
 
+`video/18_gis_site_story.py` renders the site-story video (`out/video/18_GIS_Site_Story.mp4`, about 75 s): cyclones 1970-2024, observed climate 1981-2024 at four cities (ERA5), people 2015-2030 (WorldPop, projected after the census), projected climate to 2050 (CMIP6) and the final scores.
+
 `make_bay_coast.py` rebuilds the Bay shoreline from the Natural Earth coastline. `report/make_report.js` rebuilds the report (Node, `docx` package).
 
 ## Inputs (`raw/`, `data/`)
@@ -43,6 +45,10 @@ Each file names its source and the date it was read (1 December 2026).
 | `cmip6_points.json` | Hot days, rain and wettest day, 1995-2014 and 2031-2050, at six points | Open-Meteo Climate API, MRI-AGCM3-2-S |
 | `elev_district.json` | Mean ground level and share of land at or below 5 m | Open-Meteo Elevation API (Copernicus DEM 90 m) |
 | `site_inputs.json` | Site catchment population, coastal-strip population, cyclone counts, ground level | WorldPop API v3 (2025, 100 m); IBTrACS; SRTM 30 m through OpenTopoData |
+| `tracks_34kt.json` | Every storm of 34 kt or more near Bangladesh, 1970-2024 (for the video) | IBTrACS v04r01 |
+| `era5_points.json` | Yearly mean temperature, hot days, rain and wettest day, 1981-2024, at Chattogram, Dhaka, Khulna, Rajshahi | ERA5 through Open-Meteo |
+| `cmip6_annual_points.json` | The same, yearly, 2015-2050 | Open-Meteo Climate API, MRI-AGCM3-2-S |
+| `worldpop_district_2015_2030.json` | People in each district, 2015-2030 (projected after the census) | WorldPop API v3 |
 | `data/infrastructure.csv` | Seaports, international airports, EPZs, economic zones | port authorities, CAAB, BEPZA, BEZA |
 | `data/candidate_sites.csv` | The nine stage 2 points | fixed by the team before scoring |
 
